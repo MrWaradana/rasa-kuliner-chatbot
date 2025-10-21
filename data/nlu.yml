@@ -1,0 +1,300 @@
+version: "3.1"
+
+nlu:
+- intent: ask_certificate
+  examples: |
+    - Is [Warung Sederhana](restaurant) halal certified?
+    - Does [Bakmi GM](restaurant) have a halal certificate?
+    - Show the halal certificate for [Bebek Goreng Haji Slamet](restaurant)
+    - Is [ramen](menu_item) at [Ichiban Sushi](restaurant) halal?
+    - Is this [Padang](cuisine) restaurant halal certified?
+    - Is [Nasi Uduk Ibu Sari](restaurant) officially halal?
+    - Is the [shawarma](menu_item) halal at [Abu Bakar](restaurant)?
+    - Do you have halal info for [Japanese](cuisine) places?
+    - Verify halal status of [Sate Khas Senayan](restaurant)
+    - Is there an MUI certificate for [KFC](restaurant)?
+    - Does [Bebek Kaleyo](restaurant) hold a halal certificate?
+    - Is the kitchen halal at [Sushi Tei](restaurant)?
+    - Is the [bakso](menu_item) here halal?
+    - Apakah [Rumah Makan Sederhana](restaurant) bersertifikat halal?
+    - Tunjukkan sertifikat halal untuk [Ayam Bakar Pak D](restaurant)
+
+- intent: ask_recommendation
+  examples: |
+    - Recommend a [halal](dietary_preference) [Padang](cuisine) spot in [Jakarta](location)
+    - Any [Sunda](cuisine) places near [Bandung](location) you recommend?
+    - Suggest a [budget](price_range) [halal](dietary_preference) restaurant
+    - I want [Japanese](cuisine) halal food in [Kemang](location)
+    - Give me top picks for [Middle Eastern](cuisine) around [Depok](location)
+    - Best [halal](dietary_preference) brunch places in [Surabaya](location)
+    - What do you recommend for [vegetarian](dietary_preference) options?
+    - Suggest something [mid-range](price_range) for dinner
+    - Any good [seafood](cuisine) that is [halal](dietary_preference)?
+    - Recommend a family-friendly place in [Bogor](location)
+    - Cari rekomendasi [halal](dietary_preference) di [Jakarta Selatan](location)
+    - Looking for [cheap](price_range) eats near [Monas](location)
+    - What is a good [Italian](cuisine) halal option?
+    - Recommend [halal](dietary_preference) [ramen](menu_item) around [BSD](location)
+    - Where should I eat [halal](dietary_preference) lunch in [Senayan](location)?
+
+- intent: ask_nearby
+  examples: |
+    - What halal restaurants are near me?
+    - Any places close to [Kemang](location)?
+    - Find nearby options in [Bandung](location)
+    - Tampilkan resto terdekat di [Depok](location)
+    - Show what's around [Monas](location)
+    - Anything close to my area?
+    - Cari tempat makan halal dekat sini
+    - What is near [Senayan](location)?
+    - Places within walking distance in [Bogor](location)
+    - Rekomendasi sekitar [Jakarta Pusat](location)
+    - Nearby [Sunda](cuisine) food near [Dago](location)
+    - Halal coffee shops near [Kuningan](location)
+    - Restaurant dekat [ITC Kuningan](location)
+    - Any [budget](price_range) spots near [Tebet](location)?
+    - Find something close by in [Surabaya](location)
+
+- intent: ask_opening_hours
+  examples: |
+    - What are the opening hours of [Bakmi GM](restaurant)?
+    - When does [Sate Khas Senayan](restaurant) open on [Monday](day)?
+    - Is [Bebek Kaleyo](restaurant) open on [Sunday](day)?
+    - Jam buka [Warung Sederhana](restaurant) hari [Sabtu](day) berapa?
+    - Does [KFC](restaurant) open late on [Friday](day)?
+    - What time does [Sushi Tei](restaurant) close on [Saturday](day)?
+    - Are you open today at [Ayam Bakar Pak D](restaurant)?
+    - Is [Rumah Makan Sederhana](restaurant) open now?
+    - Opening hours for [Nasi Uduk Ibu Sari](restaurant) please
+    - Is [Abu Bakar](restaurant) open on [Thursday](day)?
+    - What time does [Ichiban Sushi](restaurant) open?
+    - Tutup jam berapa [Bebek Goreng Haji Slamet](restaurant) hari [Minggu](day)?
+    - Can I visit [Padang Sederhana](restaurant) on [Tuesday](day) morning?
+    - Are there lunch hours at [Bakso Pak Kumis](restaurant) on [Wednesday](day)?
+    - What are [Sate Khas Senayan](restaurant) business hours?
+
+- intent: greeting
+  examples: |
+    - hi
+    - hello
+    - hey
+    - hi there
+    - hello there
+    - good morning
+    - good afternoon
+    - good evening
+    - hey there
+    - yo
+    - howdy
+    - hi bot
+    - greetings
+    - morning
+    - hey friend
+    - selamat pagi
+    - selamat siang
+    - selamat sore
+    - selamat malam
+    - assalamualaikum
+    - waalaikumsalam
+    - salam
+    - halo
+    - hai
+    - apa kabar
+    - morning
+    - salam kenal
+    - shalom
+    - good day
+    - semoga harimu baik
+
+- intent: ask_price
+  examples: |
+    - Berapa harga makanan di [Warung Sederhana](restaurant)?
+    - Berapa harga mennu di [Warung Sederhana](restaurant)?
+    - How much is [rendang](menu_item) at [Warung Sederhana](restaurant)?
+    - Price for [sate ayam](menu_item) at [Sate Khas Senayan](restaurant)?
+    - What is the average price at [Bakmi GM](restaurant)?
+    - Do they have [budget](price_range) options?
+    - Show [mid-range](price_range) places for dinner
+    - Berapa harga [nasi goreng](menu_item) di [KFC](restaurant)?
+    - Is [ramen](menu_item) pricey at [Ichiban Sushi](restaurant)?
+    - What is the price range at [Bebek Kaleyo](restaurant)?
+    - Any [cheap](price_range) recommendations?
+    - Budget per person for [Japanese](cuisine) halal food?
+    - Kisaran harga di [Rumah Makan Sederhana](restaurant) berapa?
+    - Is [bakso](menu_item) [under 30k](price_range) anywhere?
+    - Cari tempat makan [murah](price_range) di [Bandung](location)
+    - Any [expensive](price_range) fine dining that is [halal](dietary_preference)?
+    - Price of [shawarma](menu_item) near [Kuningan](location)
+
+- intent: cari_rekomendasi
+  examples: |
+    - Tolong cari rekomendasi makanan [halal](dietary_preference)
+    - Rekomendasi resto [Padang](cuisine) di [Jakarta](location)
+    - Saya mau tempat makan [murah](price_range)
+    - Ada rekomendasi dekat [Kemang](location)?
+    - Rekomendasi menu [ramen](menu_item) yang [halal](dietary_preference)
+    - Cari yang cocok untuk [vegetarian](dietary_preference)
+    - Rekomendasi keluarga di [Bogor](location)
+    - Rekomendasi [Sunda](cuisine) yang [budget](price_range)
+    - Dimana tempat makan enak di [Bandung](location)?
+    - Cari resto [Middle Eastern](cuisine) di [Depok](location)
+    - Minta saran makan siang [murah](price_range)
+    - Rekomendasi cafe halal dekat [Senayan](location)
+    - Saran untuk [seafood](cuisine) yang [halal](dietary_preference)
+    - Cari yang [mid-range](price_range) untuk dinner
+    - Ada yang bagus di [Surabaya](location)?
+    - Tampilkan hidangan [halal](dietary_preference)
+    - Show me [halal](dietary_preference) food
+    - Tampilkan makanan [halal](dietary_preference)
+    - Cari hidangan [vegetarian](dietary_preference)
+    - Ada pilihan [vegan](dietary_preference)?
+
+- intent: complaint
+  examples: |
+    - The info for [Bakmi GM](restaurant) is wrong
+    - Address of [Bebek Kaleyo](restaurant) is incorrect
+    - I got the wrong opening hours
+    - Prices shown are not accurate
+    - This place is not actually [halal](dietary_preference)
+    - The recommendation was far from [Kemang](location)
+    - Too few options shown
+    - The app is slow
+    - I cannot find [ramen](menu_item) you suggested
+    - Duplicate restaurants are listed
+    - This is outdated data
+    - Menu for [Sushi Tei](restaurant) is missing
+    - Location pin is off
+    - The rating seems fake for [KFC](restaurant)
+    - Saya tidak puas dengan saran ini
+
+- intent: dietary_preference
+  examples: |
+    - I only eat [halal](dietary_preference)
+    - I prefer [vegetarian](dietary_preference) meals
+    - I'm [vegan](dietary_preference)
+    - [no pork](dietary_preference) please
+    - I need [gluten-free](dietary_preference) options
+    - I avoid [alcohol](dietary_preference)
+    - Looking for [dairy-free](dietary_preference)
+    - I need [nut-free](dietary_preference) choices
+    - I eat [pescatarian](dietary_preference)
+    - Saya hanya makan [halal](dietary_preference)
+    - Prefer [low-sugar](dietary_preference) menu
+    - Tolong yang [vegetarian](dietary_preference)
+    - I want [no beef](dietary_preference)
+    - Menu [low-carb](dietary_preference) please
+    - I cannot have [peanuts](dietary_preference)
+
+- intent: feedback_positive
+  examples: |
+    - Thanks, that helps a lot
+    - Great recommendation
+    - This is very helpful
+    - Awesome, thank you
+    - Perfect, found a place
+    - Mantap, makasih
+    - Bagus sekali
+    - Love the suggestions
+    - Works for me
+    - Exactly what I needed
+    - Sip, cocok
+    - Terbaik!
+    - Nice job
+    - That was quick
+    - Informasinya jelas
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - talk to you later
+    - catch you later
+    - see ya
+    - bye bye
+    - thanks, bye
+    - sampai jumpa
+    - dadah
+    - aku pergi dulu
+    - take care
+    - see you tomorrow
+    - have a good day
+    - later
+
+- intent: tanya_lokasi
+  examples: |
+    - Di mana lokasi [Bakmi GM](restaurant)?
+    - Alamat [Bebek Kaleyo](restaurant) di mana?
+    - Where is [Sate Khas Senayan](restaurant) located?
+    - Lokasi [Warung Sederhana](restaurant) di [Bandung](location) ada?
+    - Map untuk [KFC](restaurant) dong
+    - Tunjukkan alamat [Sushi Tei](restaurant)
+    - Is there a branch in [Jakarta Selatan](location)?
+    - Cabang [Ayam Bakar Pak D](restaurant) dekat [Kemang](location) di mana?
+    - Where can I find [Rumah Makan Sederhana](restaurant)?
+    - Which area is [Ichiban Sushi](restaurant) in?
+    - Dekat [Monas](location) lokasinya di mana?
+    - Share location [Bakso Pak Kumis](restaurant)
+    - Address for [Nasi Uduk Ibu Sari](restaurant) please
+    - Petunjuk arah ke [Sate Khas Senayan](restaurant)
+    - Apakah ada di [Bogor](location)?
+
+- intent: tanya_menu
+  examples: |
+    - Menu di [Warung Sederhana](restaurant) apa saja?
+    - What dishes are available at [Bakmi GM](restaurant)?
+    - Apakah ada [rendang](menu_item) di [Padang Sederhana](restaurant)?
+    - Do they serve [ramen](menu_item) at [Ichiban Sushi](restaurant)?
+    - Tampilkan menu [Sushi Tei](restaurant)
+    - Any [vegetarian](dietary_preference) options on the menu?
+    - Ada [sate ayam](menu_item)?
+    - What [Japanese](cuisine) items do they have?
+    - Is [shawarma](menu_item) available?
+    - Daftar menu untuk [Bebek Kaleyo](restaurant) dong
+    - Menu spesial hari ini di [KFC](restaurant) apa?
+    - Apakah ada menu anak?
+    - Do they have [bakso](menu_item)?
+    - Variasi [seafood](cuisine) di sana apa?
+    - Menu sarapan di [Nasi Uduk Ibu Sari](restaurant) ada?
+    - Tampilkan hidangan [halal](dietary_preference)
+    - Show me [halal](dietary_preference) dishes
+    - Ada hidangan [vegetarian](dietary_preference)?
+    - Pilihan menu [vegan](dietary_preference)
+    - Makanan [halal](dietary_preference) apa saja
+    - Menu [non-pedas](dietary_preference) dong
+
+- intent: tanya_rating
+  examples: |
+    - Berapa rating [Bakmi GM](restaurant)?
+    - How good is [Sate Khas Senayan](restaurant)?
+    - Tampilkan ulasan untuk [Bebek Kaleyo](restaurant)
+    - Is [Warung Sederhana](restaurant) well rated?
+    - Skor bintang [KFC](restaurant) berapa?
+    - Ada review terbaru untuk [Sushi Tei](restaurant)?
+    - Apakah [Ayam Bakar Pak D](restaurant) direkomendasikan?
+    - Compare ratings of [Rumah Makan Sederhana](restaurant)
+    - Rating tempat dekat [Kemang](location) gimana?
+    - Nilai rata-rata untuk [Ichiban Sushi](restaurant)?
+    - Ulasan pelanggan untuk [Bakso Pak Kumis](restaurant)
+    - Seberapa bagus [Nasi Uduk Ibu Sari](restaurant)?
+    - Ada testimoni tentang [Bebek Goreng Haji Slamet](restaurant)?
+    - Show top-rated places in [Jakarta](location)
+    - Tempat dengan rating tinggi di [Bandung](location) apa?
+
+- intent: terima_kasih
+  examples: |
+    - terima kasih
+    - makasih
+    - makasih banyak
+    - thanks
+    - thank you
+    - banyak terima kasih
+    - terima kasih ya
+    - makasih gan
+    - makasih banget
+    - appreciate it
+    - much appreciated
+    - terima kasih atas bantuannya
+    - thanks a lot
+    - thank you so much
+    - makasih infonya

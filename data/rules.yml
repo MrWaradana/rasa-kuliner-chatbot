@@ -1,0 +1,16 @@
+version: "3.1"
+
+rules:
+
+- rule: Say goodbye anytime the user says goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Show menu when restaurant entity is present
+  steps:
+  - intent: tanya_menu
+    entities:
+    - restaurant
+  - action: action_describe_menu
+  - action: utter_anything_else

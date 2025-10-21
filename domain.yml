@@ -1,0 +1,226 @@
+version: "3.1"
+
+intents:
+  - ask_certificate
+  - ask_recommendation
+  - ask_nearby
+  - ask_opening_hours
+  - greeting
+  - ask_price
+  - cari_rekomendasi
+  - complaint
+  - dietary_preference
+  - feedback_positive
+  - goodbye
+  - tanya_lokasi
+  - tanya_menu
+  - tanya_rating
+  - terima_kasih
+
+
+entities:
+  - cuisine
+  - dietary_preference
+  - location
+  - restaurant
+  - price_range
+  - menu_item
+  - day
+
+slots:
+  cuisine:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: cuisine
+
+  dietary_preference:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: dietary_preference
+
+  location:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: location
+
+  restaurant:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: restaurant
+
+  price_range:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: price_range
+
+  menu_item:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: menu_item
+
+  day:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: day
+
+  # Additional slots used by actions
+  selected_restaurant:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: custom
+  has_halal_certificate:
+    type: bool
+    influence_conversation: false
+    mappings:
+      - type: custom
+  last_complaint:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: custom
+  amount:
+    type: any
+    influence_conversation: false
+    mappings:
+      - type: custom
+  has_sufficient_funds:
+    type: bool
+    influence_conversation: false
+    mappings:
+      - type: custom
+
+responses:
+  utter_greeting:
+  - text: "Halo! Ada yang bisa saya bantu?"
+  - text: "Hai! Butuh bantuan mencari tempat makan?"
+  - text: "Halo, ada yang bisa kubantu hari ini?"
+  - text: "Selamat datang! Apa yang ingin kamu cari?"
+
+  utter_ask_cuisine:
+  - text: "Kamu ingin jenis masakan apa?"
+  - text: "Lagi pengin masakan apa nih?"
+  - text: "Prefer masakan Indonesia, Barat, Jepang, atau lainnya?"
+  - text: "Jenis kuliner apa yang kamu suka?"
+
+  utter_ask_dietary_preference:
+  - text: "Ada preferensi diet tertentu (mis. halal, vegan, tanpa gluten)?"
+  - text: "Punya batasan atau preferensi diet? (halal, vegetarian, dsb.)"
+  - text: "Apakah perlu menyesuaikan dengan diet tertentu?"
+  - text: "Ada preferensi seperti halal, bebas gluten, atau lainnya?"
+
+  utter_ask_location:
+  - text: "Di area atau lokasi mana kamu mencari?"
+  - text: "Kamu mau cari di daerah mana?"
+  - text: "Lokasi terdekat yang diinginkan di mana?"
+  - text: "Sebutkan area/kota yang kamu mau, ya."
+
+  utter_ask_price_range:
+  - text: "Rentang harga yang diinginkan?"
+  - text: "Kisaran budget berapa per orang?"
+  - text: "Prefer murah, menengah, atau premium?"
+  - text: "Berapa estimasi harga yang nyaman buat kamu?"
+
+  utter_ask_restaurant:
+  - text: "Nama restorannya apa?"
+  - text: "Bisa sebutkan nama restoran yang dimaksud?"
+  - text: "Restoran mana yang ingin kamu cek?"
+  - text: "Apa nama tempat makannya?"
+
+  utter_ask_menu_item:
+  - text: "Menu apa yang kamu cari?"
+  - text: "Ada menu tertentu yang ingin kamu ketahui?"
+  - text: "Kamu ingin informasi tentang menu apa?"
+  - text: "Menu spesifik apa yang kamu maksud?"
+
+  utter_ask_day:
+  - text: "Untuk hari apa?"
+  - text: "Hari apa yang kamu maksud?"
+  - text: "Kamu ingin info untuk hari apa?"
+  - text: "Kapan tepatnya, harinya?"
+
+  utter_anything_else:
+  - text: "Ada yang bisa saya bantu lagi?"
+  - text: "Butuh bantuan lain?"
+  - text: "Ada pertanyaan lain?"
+  - text: "Ingin cari info lainnya?"
+
+  utter_apologize:
+  - text: "Maaf atas ketidaknyamanannya. Kami akan menindaklanjuti."
+  - text: "Mohon maaf atas kendalanya, akan kami cek lebih lanjut."
+  - text: "Maaf, kami akan segera menindaklanjuti masalah ini."
+  - text: "Kami minta maaf, kami akan memperbaikinya secepatnya."
+
+  utter_thanks_feedback:
+  - text: "Terima kasih atas masukan positifnya!"
+  - text: "Terima kasih, masukannya sangat membantu!"
+  - text: "Wah, terima kasih atas feedbacknya!"
+  - text: "Terima kasih banyak untuk tanggapannya!"
+
+  utter_you_are_welcome:
+  - text: "Sama-sama! Senang bisa membantu."
+  - text: "Dengan senang hati!"
+  - text: "Sama-sama, semoga bermanfaat."
+  - text: "Kapan pun! Senang bisa membantu."
+
+  utter_goodbye:
+  - text: "Sampai jumpa!"
+  - text: "Dadah! Semoga harimu menyenangkan."
+  - text: "Terima kasih, sampai ketemu lagi!"
+  - text: "Sampai jumpa lagi!"
+
+  utter_cheer_up:
+  - text: "Semoga ini bisa menyemangati kamu:"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+  - text: "Jangan khawatir, kamu pasti bisa!"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+  - text: "Tetap semangat! Ini untukmu:"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_did_that_help:
+  - text: "Apakah itu membantu?"
+  - text: "Apakah informasi ini membantu?"
+  - text: "Sudah jelas dan membantu?"
+  - text: "Bagaimana, cukup membantu?"
+
+  utter_happy:
+  - text: "Mantap, lanjut!"
+  - text: "Keren, kita lanjut ya!"
+  - text: "Sip, ayo lanjut!"
+  - text: "Baik, kita teruskan!"
+
+  utter_iamabot:
+  - text: "Saya adalah bot yang didukung oleh Rasa."
+  - text: "Saya asisten virtual berbasis Rasa."
+  - text: "Saya bot Rasa yang siap membantu."
+  - text: "Saya asisten otomatis yang berjalan di Rasa."
+
+actions:
+  - action_recommend_halal
+  - action_find_nearby
+  - action_provide_location
+  - action_get_opening_hours
+  - action_get_price_info
+  - action_describe_menu
+  - action_check_certificate
+  - action_get_rating
+  - action_log_complaint
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

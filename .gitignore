@@ -1,0 +1,10 @@
+.rasa
+rasa
+..rasa
+*rasa
+.rasa/
+
+cache/
+*cache
+.cache
+.cache/

@@ -1,0 +1,94 @@
+version: "3.1"
+
+stories:
+- story: salam dan minta rekomendasi dengan preferensi diet
+  steps:
+  - intent: greeting
+  - action: utter_greeting
+  - intent: ask_recommendation
+  - action: utter_ask_cuisine
+  - intent: dietary_preference
+  - action: action_recommend_halal
+  - action: utter_anything_else
+
+- story: cari rekomendasi cepat
+  steps:
+  - intent: cari_rekomendasi
+  - action: action_recommend_halal
+  - action: utter_anything_else
+
+- story: tanya tempat terdekat dan lokasi
+  steps:
+  - intent: ask_nearby
+  - action: action_find_nearby
+  - intent: tanya_lokasi
+  - action: action_provide_location
+  - action: utter_anything_else
+
+- story: tanya jam operasional
+  steps:
+  - intent: ask_opening_hours
+  - action: action_get_opening_hours
+  - action: utter_anything_else
+
+- story: tanya harga dan menu
+  steps:
+  - intent: ask_price
+  - action: action_get_price_info
+  - intent: tanya_menu
+    entities:
+    - selected_restaurant: "Warung Sederhana"
+  - action: action_describe_menu
+  - action: utter_anything_else
+
+- story: tanya menu dengan nama restoran
+  steps:
+  - intent: tanya_menu
+    entities:
+    - restaurant
+  - action: action_describe_menu
+  - action: utter_anything_else
+
+- story: tanya menu langsung (tanpa restoran terpilih)
+  steps:
+  - intent: tanya_menu
+  - action: action_recommend_halal
+  - action: action_describe_menu
+  - action: utter_anything_else
+
+- story: tanya menu dengan dietary preference
+  steps:
+  - intent: tanya_menu
+  - action: action_recommend_halal
+  - action: utter_anything_else
+
+- story: cek sertifikat halal dan rating
+  steps:
+  - intent: ask_certificate
+  - action: action_check_certificate
+  - intent: tanya_rating
+  - action: action_get_rating
+  - action: utter_anything_else
+
+- story: tangani keluhan hingga pamit
+  steps:
+  - intent: complaint
+  - action: utter_apologize
+  - action: action_log_complaint
+  - intent: feedback_positive
+  - action: utter_thanks_feedback
+  - intent: terima_kasih
+  - action: utter_you_are_welcome
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: terima kasih dan pamit
+  steps:
+  - intent: terima_kasih
+  - action: utter_you_are_welcome
+  - action: utter_goodbye
+
+- story: tanya harga di restoran tertentu
+  steps:
+  - intent: ask_price
+  - action: action_get_price_info  
