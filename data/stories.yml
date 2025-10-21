@@ -37,7 +37,7 @@ stories:
   - action: action_get_price_info
   - intent: tanya_menu
     entities:
-    - selected_restaurant: "Warung Sederhana"
+    - restaurant
   - action: action_describe_menu
   - action: utter_anything_else
 

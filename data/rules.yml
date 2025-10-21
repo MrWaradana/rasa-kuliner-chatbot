@@ -7,10 +7,18 @@ rules:
   - intent: goodbye
   - action: utter_goodbye
 
-- rule: Show menu when restaurant entity is present
+- rule: Show menu when restaurant entity is present and users asks for menu
   steps:
   - intent: tanya_menu
     entities:
     - restaurant
   - action: action_describe_menu
+  - action: utter_anything_else
+
+- rule: Show restaurant location when user asks for location
+  steps:
+  - intent: tanya_lokasi
+    entities:
+    - restaurant
+  - action: action_provide_location
   - action: utter_anything_else
